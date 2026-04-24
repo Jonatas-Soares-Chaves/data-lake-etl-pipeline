@@ -29,7 +29,6 @@ def transform_data():
     }
     df["mes"] = df["mes"].map(meses_pt)
 
-    # 🔥 Métrica de negócio
     df["lucro_estimado"] = (
         (df["preco"] - df["preco_unitario"]).clip(lower=0)
         * df["quantidade"]
