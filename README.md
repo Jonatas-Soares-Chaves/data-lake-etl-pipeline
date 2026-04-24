@@ -2,12 +2,13 @@
 
 Pipeline de dados end-to-end com ingestão em MySQL, transformação em Python e análise no Power BI.
 
-[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://mysql.com)
-[![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org)
-[![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com)
-[![ETL Pipeline](https://img.shields.io/badge/ETL-Pipeline-6A1B9A?style=for-the-badge)]()
-[![Data Lake](https://img.shields.io/badge/Data%20Lake-Architecture-1565C0?style=for-the-badge)]()
+[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat&logo=python&logoColor=white)](https://python.org)
+[![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?style=flat&logo=mysql&logoColor=white)](https://mysql.com)
+[![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-150458?style=flat&logo=pandas&logoColor=white)](https://pandas.pydata.org)
+[![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=flat&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com)
+[![ETL Pipeline](https://img.shields.io/badge/ETL-Pipeline-6A1B9A?style=flat)]()
+[![Data Lake](https://img.shields.io/badge/Data%20Lake-Architecture-1565C0?style=flat)]()
+[![Tests](https://img.shields.io/badge/Tests-pytest-brightgreen?style=flat&logo=pytest)](https://pytest.org)
 
 ---
 
