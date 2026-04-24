@@ -1,0 +1,21 @@
+version: '3'
+
+services:
+  mysql:
+    image: mysql:8
+    container_name: mysql_datalake
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: datalake_db
+    ports:
+      - "3306:3306"
+
+  airflow:
+    image: apache/airflow:2.7.0
+    container_name: airflow
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./airflow:/opt/airflow/dags
+    depends_on:
+      - mysql
