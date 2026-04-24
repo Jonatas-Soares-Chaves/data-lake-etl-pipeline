@@ -8,6 +8,7 @@ Pipeline de dados end-to-end com ingestão em MySQL, transformação em Python e
 [![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=flat&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com)
 [![ETL Pipeline](https://img.shields.io/badge/ETL-Pipeline-6A1B9A?style=flat)]()
 [![Data Lake](https://img.shields.io/badge/Data%20Lake-Architecture-1565C0?style=flat)]()
+[![Tests](https://img.shields.io/badge/Tests-pytest-brightgreen?style=flat&logo=pytest)](https://pytest.org)
 
 ---
 
